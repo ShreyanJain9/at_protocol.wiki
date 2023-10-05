@@ -7,10 +7,10 @@ To get an array of `ATProto::Writes::Write` objects, you can use the class metho
 require 'at_protocol'
 
 writes_array = ATProto::Writes.generate do
-   create({ :the=>"hash", :of=>"the", :record=>"you", :want=>"to create" }) 
+   create the: "hash", of: "the", record: "you", want: "to create"
    # you just need the raw value of the record. Include the "$type" field so the gem can infer the collection. 
    # it doesn't matter if you use symbols or strings, but I prefer symbols
-   update(ATProto::AtUri("an imaginary at:// uri"), {:raw=>"hash", :of=>"record"}) 
+   update(ATProto::AtUri("an imaginary at:// uri"), raw: "hash", of: "record") 
    delete(ATProto::AtUri("another at:// uri"))
 end
 
