@@ -8,7 +8,7 @@ Ruby's built-in `URI` module will not work with the AT URI scheme, as it interpr
 
 While `#repo` can technically be either a handle or a DID, I strongly recommend DIDs. The `ATProto::AtUri()` helper method resolves handles to their DIDs when creating the instance. 
 
-It does not yet include fields for `query` or `fragment` since they are currently not permitted by the AT Protocol. 
+It also allows including `query` and `fragment` fields, although they are currently not permitted by the AT Protocol. 
 
 `ATProto::AtUri()` is also a helper method to convert strings in the `at://<did_or_handle>/<collection>/<rkey>` format to an instance of `ATProto::AtUri`. It can also convert `https://bsky.app` urls for posts and profiles. 
 
